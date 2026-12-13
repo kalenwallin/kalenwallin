@@ -12,6 +12,15 @@
 
 - [my-zen](https://github.com/kalenwallin/my-zen): Arc-style little windows and other tweaks for Zen Browser
 
+### Past projects 📦
+
+- [android-otp-copy](https://github.com/kalenwallin/android-otp-copy): Android app that reads notifications and copies any OTPs to the clipboard
+- [auto-read-filter](https://github.com/kalenwallin/auto-read-filter): Automatically marks matching mention messages as read based on configurable keyword/pattern rules
+- [portfolio.v2](https://github.com/kalenwallin/portfolio.v2): 2nd custom portfolio, built with Django
+- [astro.v2](https://github.com/kalenwallin/astro.v2): Astro remake of portfolio.v2
+- [portfolio.v1](https://github.com/kalenwallin/portfolio.v1): 1st custom portfolio, built with Blazor
+- [astro.v1](https://github.com/kalenwallin/astro.v1): Remake of portfolio.v1 in Astro for speed and fun 🙂
+
 ### For humans 🧑
 
 A quick read isn't enough to judge someone by - I'd love to connect! DM me on LinkedIn `@kalenwallin` or drop some mail to [kalenwallin1@gmail.com](mailto:kalenwallin1@gmail.com).
