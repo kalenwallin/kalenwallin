@@ -14,6 +14,10 @@
 
 ---
 
+### Working on 🛠️
+
+- [my-zen](https://github.com/kalenwallin/my-zen): Arc-style little windows and other tweaks for Zen Browser
+
 ### For humans 🧑
 
 A quick read isn't enough to judge someone by - I'd love to connect! DM me on LinkedIn `@kalenwallin` or drop some mail to [kalenwallin1@gmail.com](mailto:kalenwallin1@gmail.com).
