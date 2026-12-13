@@ -1,4 +1,4 @@
-[![MasterHead](https://i.kalenwallin.com/file/portfoliov2/media/v3-kalen.png)](https://kalenwallin.com)
+<!-- [![MasterHead](https://i.kalenwallin.com/file/portfoliov2/media/v3-kalen.png)](https://kalenwallin.com) -->
 <h1 align="center">Hi 👋 I'm Kalen Wallin</h1>
 <h3 align="center">A passionate software engineer in Lincoln, Nebraska</h3>
 
