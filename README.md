@@ -11,6 +11,7 @@
 ### Working on 🛠️
 
 - [my-zen](https://github.com/kalenwallin/my-zen): Arc-style little windows and other tweaks for Zen Browser
+- [my-sleep](https://github.com/kalenwallin/my-sleep): Web and Android sleep dashboard for Withings sleep pad data, with experimental direct Bluetooth sync
 
 ### Past projects 📦
 
