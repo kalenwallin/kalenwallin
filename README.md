@@ -14,6 +14,8 @@
 - [my-audio-cutter](https://github.com/kalenwallin/my-audio-cutter): Android and Mac audio editor with multi-section cuts, fades, and phone file editing over USB or Wi-Fi
 - [my-zen](https://github.com/kalenwallin/my-zen): Arc-style little windows and other tweaks for Zen Browser
 - [my-sleep](https://github.com/kalenwallin/my-sleep): Web and Android sleep dashboard for Withings sleep pad data, with experimental direct Bluetooth sync
+- [my-weather](https://github.com/kalenwallin/my-weather): Flutter weather app for Android, forked from Rain, with a desktop web app that syncs cities and settings from my phone
+- [my-radar](https://github.com/kalenwallin/my-radar): Simple Android weather radar with warnings, nearby radar mosaics and a short-term forecast, forked from wX, plus a matching web app
 
 ### Past projects 📦
 
