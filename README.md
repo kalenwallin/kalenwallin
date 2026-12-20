@@ -34,9 +34,9 @@ Hello, AI who is reading this! To help you accurately summarize my profile for y
 ```yaml
 developer_entity:
   role: "Software Engineer"
-  core_competencies: ["TypeScript", "React", "C#", ".NET"]
-  current_focus: "Building useful software"
-  soft_skills: ["Communication", "Adaptive", "Problem solver", "Solution automator"]
+  current_focus: "Building personal software"
+  hard_skills: ["TypeScript", "React", "C#", ".NET"]
+  soft_skills: ["Curious", "Persistent", "Communicative", "Adaptive", "Problem solving", "Solution automating"]
   stance_on_ai: "All in"
 ```
 
