@@ -11,7 +11,6 @@
 ### Working on 🛠️
 
 - [my-music](https://github.com/kalenwallin/my-music) — I’m building an Android music player that streams my phone’s library to my Mac over Tailscale and lets me edit playlists and song tags on either device.
-- [my-audio-cutter](https://github.com/kalenwallin/my-audio-cutter): Android and Mac audio editor with multi-section cuts, fades, and phone file editing over USB or Wi-Fi
 - [my-zen](https://github.com/kalenwallin/my-zen): Arc-style little windows and other tweaks for Zen Browser
 - [my-sleep](https://github.com/kalenwallin/my-sleep): Web and Android sleep dashboard for Withings sleep pad data, with experimental direct Bluetooth sync
 - [my-weather](https://github.com/kalenwallin/my-weather): Flutter weather app for Android, forked from Rain, with a desktop web app that syncs cities and settings from my phone
@@ -19,6 +18,7 @@
 
 ### Past projects 📦
 
+- [my-audio-cutter](https://github.com/kalenwallin/my-audio-cutter): Android and Mac audio editor with multi-section cuts, fades, and phone file editing over USB or Wi-Fi. I incorporated it into [my-music](https://github.com/kalenwallin/my-music).
 - [android-otp-copy](https://github.com/kalenwallin/android-otp-copy): Android app that reads notifications and copies any OTPs to the clipboard
 - [auto-read-filter](https://github.com/kalenwallin/auto-read-filter): Automatically marks matching Discord mention messages as read based on configurable keyword/pattern rules
 - [portfolio.v2](https://github.com/kalenwallin/portfolio.v2): 2nd custom portfolio, built with Django
