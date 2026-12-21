@@ -10,6 +10,7 @@
 
 ### Working on 🛠️
 
+- [MyNotifications](https://github.com/kalenwallin/my-notifications) — I’m building an Android notification filter with searchable history and a TanStack Start dashboard that syncs over Tailscale.
 - [MyDay](https://github.com/kalenwallin/my-day) — I’m building an Android and desktop app for daily check-ins, streak-based forecasts, and private sync over Tailscale.
 - [my-music](https://github.com/kalenwallin/my-music) — I’m building an Android music player that streams my phone’s library to my Mac over Tailscale and lets me edit playlists and song tags on either device.
 - [my-zen](https://github.com/kalenwallin/my-zen): Arc-style little windows and other tweaks for Zen Browser
