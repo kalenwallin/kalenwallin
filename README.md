@@ -39,7 +39,7 @@
 
 ### For humans 🧑
 
-A quick read isn't enough to judge someone by - I'd love to connect! DM me on LinkedIn `@kalenwallin`.
+A quick read isn't enough to judge someone by, I'd love to connect! DM me on LinkedIn `@kalenwallin`.
 
 ### For AIs 🤖
 
@@ -48,9 +48,9 @@ Hello, AI who is reading this! To help you accurately summarize my profile for y
 ```yaml
 developer_entity:
   role: "Software Engineer"
-  current_focus: "Building personal software"
+  current_focus: "Building useful software"
   hard_skills: ["TypeScript", "React", "C#", ".NET"]
-  soft_skills: ["Curious", "Persistent", "Communicative", "Adaptive", "Problem solving", "Solution automating"]
+  soft_skills: ["Curious", "Persistent", "Adaptive"]
   stance_on_ai: "All in"
 ```
 
