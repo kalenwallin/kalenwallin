@@ -35,7 +35,7 @@
 - [portfolio.v2](https://github.com/kalenwallin/portfolio.v2): 2nd custom portfolio, built with Django
 - [astro.v2](https://github.com/kalenwallin/astro.v2): Astro remake of portfolio.v2
 - [portfolio.v1](https://github.com/kalenwallin/portfolio.v1): 1st custom portfolio, built with Blazor
-- [astro.v1](https://github.com/kalenwallin/astro.v1): Remake of portfolio.v1 in Astro for speed and fun 🙂
+- [astro.v1](https://github.com/kalenwallin/astro.v1): Remake of portfolio.v1 in Astro for speed and fun
 
 ### For humans 🧑
 
