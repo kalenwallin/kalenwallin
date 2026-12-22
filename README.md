@@ -31,6 +31,7 @@
 ### Past projects 📦
 
 - [cropcache](https://kalenwallin.com/cropcache): Crop inventory tracker for bins and bags with a dashboard and map, built for Wallin Farms and synced with SnapScale
+- [agmin](https://kalenwallin.com/agmin): Minimalist version of AgSense 365 for controlling irrigation pivots with bad cell service, built with Astro for my dad
 - [nci-field-report](https://kalenwallin.com/nci-field-report): Web app that turns field scouts' voice recordings into shareable crop reports with AI
 - [my-audio-cutter](https://github.com/kalenwallin/my-audio-cutter): Android and Mac audio editor with multi-section cuts, fades, and phone file editing over USB or Wi-Fi. I incorporated it into [my-music](https://github.com/kalenwallin/my-music).
 - [android-otp-copy](https://github.com/kalenwallin/android-otp-copy): Android app that reads notifications and copies any OTPs to the clipboard
