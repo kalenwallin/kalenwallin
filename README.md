@@ -18,9 +18,17 @@
 - [my-sleep](https://github.com/kalenwallin/my-sleep): Web and Android sleep dashboard for Withings sleep pad data, with experimental direct Bluetooth sync
 - [my-weather](https://github.com/kalenwallin/my-weather): Flutter weather app for Android, forked from Rain, with a desktop web app that syncs cities and settings from my phone
 - [my-radar](https://github.com/kalenwallin/my-radar): Simple Android weather radar with warnings, nearby radar mosaics and a short-term forecast, forked from wX, plus a matching web app
+- [sports-viewer](https://kalenwallin.com/sports-viewer): Web app for watching up to four games at once that uses AI to detect commercial breaks and hide them until play resumes
+- [tier-list-maker](https://kalenwallin.com/tier-list-maker): Local-first web app for ranking anything, with optional sync across devices, share links, and PNG export
+- [sweepsfolio](https://kalenwallin.com/sweepsfolio): Sweepstakes gaming record keeper with trackers, reminders, and calculators, built with my friend Lance
+- [cost-splitter](https://kalenwallin.com/cost-splitter-features): Web and Android app for splitting group expenses and recurring bills, with receipt scanning and no account needed
+- [snapscale](https://kalenwallin.com/snapscale): Web app that turns photos of scale tickets into Excel reports, built for Wallin Farms
+- [portfolio.v3](https://kalenwallin.com/portfoliov3-development): 3rd custom portfolio and blog, built with Next.js and using Notion as the CMS
 
 ### Past projects 📦
 
+- [cropcache](https://kalenwallin.com/cropcache): Crop inventory tracker for bins and bags with a dashboard and map, built for Wallin Farms and synced with SnapScale
+- [nci-field-report](https://kalenwallin.com/nci-field-report): Web app that turns field scouts' voice recordings into shareable crop reports with AI
 - [my-audio-cutter](https://github.com/kalenwallin/my-audio-cutter): Android and Mac audio editor with multi-section cuts, fades, and phone file editing over USB or Wi-Fi. I incorporated it into [my-music](https://github.com/kalenwallin/my-music).
 - [android-otp-copy](https://github.com/kalenwallin/android-otp-copy): Android app that reads notifications and copies any OTPs to the clipboard
 - [auto-read-filter](https://github.com/kalenwallin/auto-read-filter): Automatically marks matching Discord mention messages as read based on configurable keyword/pattern rules
