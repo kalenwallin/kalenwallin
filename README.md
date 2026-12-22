@@ -10,6 +10,7 @@
 
 ### Working on 🛠️
 
+- [group-run](https://kalenwallin.com/group-run): Web and Android running app for logging runs, climbing a monthly group leaderboard, and planning the next run in group chat
 - [my-notifications](https://github.com/kalenwallin/my-notifications): I’m building an Android notification filter with searchable history and a TanStack Start dashboard that syncs over Tailscale.
 - [my-day](https://github.com/kalenwallin/my-day): I’m building an Android and desktop app for daily check-ins, streak-based forecasts, and private sync over Tailscale.
 - [my-music](https://github.com/kalenwallin/my-music): I’m building an Android music player that streams my phone’s library to my Mac over Tailscale and lets me edit playlists and song tags on either device.
