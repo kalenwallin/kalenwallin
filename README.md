@@ -15,6 +15,7 @@
 - [my-day](https://github.com/kalenwallin/my-day): Web and Android app for daily check-ins, streak-based forecasts, and private sync over Tailscale
 - [my-music](https://github.com/kalenwallin/my-music): Web and Android music player that streams my phone’s library to the Web over Tailscale and lets me edit playlists, song tags, and audio files on either device
 - [contacts-only](https://github.com/kalenwallin/contacts-only): Android call-screening app that only lets my contacts ring and rejects callers spoofing my own number
+- [t3-nearby-mute](https://github.com/kalenwallin/t3-nearby-mute): Android and Mac app that mutes T3 Code alerts on my phone while I'm at my Mac, using Bluetooth to tell when I'm nearby
 - [pickleball-dashboard](https://kalenwallin.com/pickleball-dashboard): Web dashboard that shows the weather and open courts for Thursday night pickleball, with Discord reminders for when to book inside
 - [my-zen](https://github.com/kalenwallin/my-zen): Arc-style little windows and other tweaks for Zen Browser
 - [my-trello](https://github.com/kalenwallin/my-trello): Modded Trello app for macOS with a decluttered interface and custom CSS and JavaScript
