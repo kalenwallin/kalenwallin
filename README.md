@@ -11,9 +11,9 @@
 ### Working on 🛠️
 
 - [group-run](https://kalenwallin.com/group-run): Web and Android running app for logging runs, climbing a monthly group leaderboard, and planning the next run in group chat
-- [my-notifications](https://github.com/kalenwallin/my-notifications): An Android notification filter with searchable history and a TanStack Start dashboard that syncs over Tailscale.
-- [my-day](https://github.com/kalenwallin/my-day): An Android and desktop app for daily check-ins, streak-based forecasts, and private sync over Tailscale.
-- [my-music](https://github.com/kalenwallin/my-music): An Android music player that streams my phone’s library to my Mac over Tailscale and lets me edit playlists and song tags on either device.
+- [my-notifications](https://github.com/kalenwallin/my-notifications): Android notification filter with searchable history and a TanStack Start dashboard that syncs over Tailscale.
+- [my-day](https://github.com/kalenwallin/my-day): Android and desktop app for daily check-ins, streak-based forecasts, and private sync over Tailscale.
+- [my-music](https://github.com/kalenwallin/my-music): Android music player that streams my phone’s library to my Mac over Tailscale and lets me edit playlists and song tags on either device.
 - [contacts-only](https://github.com/kalenwallin/contacts-only): Android call-screening app that only lets my contacts ring and rejects callers spoofing my own number
 - [pickleball-dashboard](https://kalenwallin.com/pickleball-dashboard): Web dashboard that shows the weather and open courts for Thursday night pickleball, with Discord reminders for when to book inside
 - [my-zen](https://github.com/kalenwallin/my-zen): Arc-style little windows and other tweaks for Zen Browser
