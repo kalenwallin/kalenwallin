@@ -10,6 +10,7 @@
 
 ### Working on 🛠️
 
+- [my-send](https://github.com/kalenwallin/my-send): Android and Mac app that sends files between my devices over Tailscale, with a command line tool for coding agents
 - [my-clip](https://github.com/kalenwallin/my-clip): Android and Mac app that syncs copied text and images between my devices over Tailscale, with a switch for each device in either app
 - [group-run](https://kalenwallin.com/group-run): Web and Android running app for logging runs, climbing a monthly group leaderboard, and planning the next run in group chat
 - [my-notifications](https://github.com/kalenwallin/my-notifications): Android notification filter with searchable history and a TanStack Start dashboard that syncs over Tailscale
