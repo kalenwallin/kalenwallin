@@ -10,6 +10,7 @@
 
 ### Working on 🛠️
 
+- [my-sound](https://github.com/kalenwallin/my-sound): Mac menu bar app for setting the volume of each app, with mute, pinned apps, and controls for output, input, and sound effects
 - [my-send](https://github.com/kalenwallin/my-send): Android and Mac app that sends files between my devices over Tailscale, with a command line tool for coding agents
 - [my-clip](https://github.com/kalenwallin/my-clip): Android and Mac app that syncs copied text and images between my devices over Tailscale, with a switch for each device in either app
 - [group-run](https://kalenwallin.com/group-run): Web and Android running app for logging runs, climbing a monthly group leaderboard, and planning the next run in group chat
